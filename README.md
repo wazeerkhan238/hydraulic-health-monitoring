@@ -68,3 +68,7 @@ Or use `hydraulic_health_monitoring.ipynb` in Colab/Kaggle. The results in `outp
 - Public laboratory dataset from one test rig, not plant data
 - Sensor failures and noise are simulated
 - The accumulator check needs a better model before it could be trusted
+
+## Copyright
+
+© Wazeer Ahmed Khan. All rights reserved. See [LICENSE](LICENSE).
