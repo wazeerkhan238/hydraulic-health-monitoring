@@ -1,0 +1,401 @@
+model,seed,n_failed,repeat,failed_sensors,target,macro_f1
+Random Forest,0,2,0,TS4+FS2,cooler,1.0
+Random Forest,0,2,0,TS4+FS2,valve,0.9830697093652276
+Random Forest,0,2,0,TS4+FS2,pump,0.9912336108718538
+Random Forest,0,2,0,TS4+FS2,accumulator,0.8008938815857616
+Random Forest,0,2,0,TS4+FS2,stability,0.5999287749287749
+Random Forest,0,2,1,TS3+FS2,cooler,1.0
+Random Forest,0,2,1,TS3+FS2,valve,0.9859518781475425
+Random Forest,0,2,1,TS3+FS2,pump,0.9941524947653337
+Random Forest,0,2,1,TS3+FS2,accumulator,0.8239845009621886
+Random Forest,0,2,1,TS3+FS2,stability,0.5999287749287749
+Random Forest,0,2,2,PS4+TS2,cooler,1.0
+Random Forest,0,2,2,PS4+TS2,valve,0.9859518781475425
+Random Forest,0,2,2,PS4+TS2,pump,1.0
+Random Forest,0,2,2,PS4+TS2,accumulator,0.8569036844179376
+Random Forest,0,2,2,PS4+TS2,stability,0.6507675749164448
+Random Forest,0,2,3,PS4+VS1,cooler,1.0
+Random Forest,0,2,3,PS4+VS1,valve,0.9772456412643634
+Random Forest,0,2,3,PS4+VS1,pump,0.9758060063405439
+Random Forest,0,2,3,PS4+VS1,accumulator,0.8606551356711579
+Random Forest,0,2,3,PS4+VS1,stability,0.6507675749164448
+Random Forest,0,2,4,PS1+TS3,cooler,1.0
+Random Forest,0,2,4,PS1+TS3,valve,0.9888150831991411
+Random Forest,0,2,4,PS1+TS3,pump,0.9941524947653337
+Random Forest,0,2,4,PS1+TS3,accumulator,0.7468183360815993
+Random Forest,0,2,4,PS1+TS3,stability,0.481370790994222
+Random Forest,0,3,0,PS2+TS3+TS1,cooler,1.0
+Random Forest,0,3,0,PS2+TS3+TS1,valve,0.07831162544607176
+Random Forest,0,3,0,PS2+TS3+TS1,pump,0.9970745105553959
+Random Forest,0,3,0,PS2+TS3+TS1,accumulator,0.8487507349126485
+Random Forest,0,3,0,PS2+TS3+TS1,stability,0.4377564979480164
+Random Forest,0,3,1,PS5+PS4+TS1,cooler,1.0
+Random Forest,0,3,1,PS5+PS4+TS1,valve,0.9916600145044663
+Random Forest,0,3,1,PS5+PS4+TS1,pump,0.9970745105553959
+Random Forest,0,3,1,PS5+PS4+TS1,accumulator,0.8795163486906391
+Random Forest,0,3,1,PS5+PS4+TS1,stability,0.6968500520652552
+Random Forest,0,3,2,PS4+EPS1+TS4,cooler,1.0
+Random Forest,0,3,2,PS4+EPS1+TS4,valve,0.9830697093652276
+Random Forest,0,3,2,PS4+EPS1+TS4,pump,0.9853725527769793
+Random Forest,0,3,2,PS4+EPS1+TS4,accumulator,0.8404244607783163
+Random Forest,0,3,2,PS4+EPS1+TS4,stability,0.6149882903981264
+Random Forest,0,3,3,EPS1+FS1+VS1,cooler,1.0
+Random Forest,0,3,3,EPS1+FS1+VS1,valve,0.9859518781475425
+Random Forest,0,3,3,EPS1+FS1+VS1,pump,0.5999290831916735
+Random Forest,0,3,3,EPS1+FS1+VS1,accumulator,0.8574627377732483
+Random Forest,0,3,3,EPS1+FS1+VS1,stability,0.4377564979480164
+Random Forest,0,3,4,TS1+FS2+TS4,cooler,1.0
+Random Forest,0,3,4,TS1+FS2+TS4,valve,0.9944873469596844
+Random Forest,0,3,4,TS1+FS2+TS4,pump,0.9970745105553959
+Random Forest,0,3,4,TS1+FS2+TS4,accumulator,0.7985395419132023
+Random Forest,0,3,4,TS1+FS2+TS4,stability,0.6438149972632731
+Gradient Boosting,0,2,0,TS4+FS2,cooler,0.9366891035020973
+Gradient Boosting,0,2,0,TS4+FS2,valve,0.9907759581357993
+Gradient Boosting,0,2,0,TS4+FS2,pump,0.9793952247822874
+Gradient Boosting,0,2,0,TS4+FS2,accumulator,0.7224306648916279
+Gradient Boosting,0,2,0,TS4+FS2,stability,0.7248627660998794
+Gradient Boosting,0,2,1,TS3+FS2,cooler,1.0
+Gradient Boosting,0,2,1,TS3+FS2,valve,0.9907759581357993
+Gradient Boosting,0,2,1,TS3+FS2,pump,0.9614934388803736
+Gradient Boosting,0,2,1,TS3+FS2,accumulator,0.7172604953211719
+Gradient Boosting,0,2,1,TS3+FS2,stability,0.7105633802816902
+Gradient Boosting,0,2,2,PS4+TS2,cooler,1.0
+Gradient Boosting,0,2,2,PS4+TS2,valve,0.9907759581357993
+Gradient Boosting,0,2,2,PS4+TS2,pump,0.9734569689944944
+Gradient Boosting,0,2,2,PS4+TS2,accumulator,0.8417921605460943
+Gradient Boosting,0,2,2,PS4+TS2,stability,0.739047619047619
+Gradient Boosting,0,2,3,PS4+VS1,cooler,1.0
+Gradient Boosting,0,2,3,PS4+VS1,valve,0.9907759581357993
+Gradient Boosting,0,2,3,PS4+VS1,pump,0.9546106960453505
+Gradient Boosting,0,2,3,PS4+VS1,accumulator,0.8581395969180388
+Gradient Boosting,0,2,3,PS4+VS1,stability,0.7194825039474354
+Gradient Boosting,0,2,4,PS1+TS3,cooler,1.0
+Gradient Boosting,0,2,4,PS1+TS3,valve,0.9944873469596844
+Gradient Boosting,0,2,4,PS1+TS3,pump,0.892568242287767
+Gradient Boosting,0,2,4,PS1+TS3,accumulator,0.5899668414787547
+Gradient Boosting,0,2,4,PS1+TS3,stability,0.7224792139077854
+Gradient Boosting,0,3,0,PS2+TS3+TS1,cooler,1.0
+Gradient Boosting,0,3,0,PS2+TS3+TS1,valve,0.05379629629629629
+Gradient Boosting,0,3,0,PS2+TS3+TS1,pump,0.9882564102564103
+Gradient Boosting,0,3,0,PS2+TS3+TS1,accumulator,0.7428039439939003
+Gradient Boosting,0,3,0,PS2+TS3+TS1,stability,0.4377564979480164
+Gradient Boosting,0,3,1,PS5+PS4+TS1,cooler,1.0
+Gradient Boosting,0,3,1,PS5+PS4+TS1,valve,0.9907759581357993
+Gradient Boosting,0,3,1,PS5+PS4+TS1,pump,0.9764294169111215
+Gradient Boosting,0,3,1,PS5+PS4+TS1,accumulator,0.8489177082851993
+Gradient Boosting,0,3,1,PS5+PS4+TS1,stability,0.7445464752586415
+Gradient Boosting,0,3,2,PS4+EPS1+TS4,cooler,1.0
+Gradient Boosting,0,3,2,PS4+EPS1+TS4,valve,0.9907759581357993
+Gradient Boosting,0,3,2,PS4+EPS1+TS4,pump,0.6343173292569896
+Gradient Boosting,0,3,2,PS4+EPS1+TS4,accumulator,0.8378475670153235
+Gradient Boosting,0,3,2,PS4+EPS1+TS4,stability,0.7105633802816902
+Gradient Boosting,0,3,3,EPS1+FS1+VS1,cooler,1.0
+Gradient Boosting,0,3,3,EPS1+FS1+VS1,valve,0.9907759581357993
+Gradient Boosting,0,3,3,EPS1+FS1+VS1,pump,0.204
+Gradient Boosting,0,3,3,EPS1+FS1+VS1,accumulator,0.844827352020324
+Gradient Boosting,0,3,3,EPS1+FS1+VS1,stability,0.6480237154150198
+Gradient Boosting,0,3,4,TS1+FS2+TS4,cooler,0.9066478775742293
+Gradient Boosting,0,3,4,TS1+FS2+TS4,valve,0.9907759581357993
+Gradient Boosting,0,3,4,TS1+FS2+TS4,pump,0.9764294169111215
+Gradient Boosting,0,3,4,TS1+FS2+TS4,accumulator,0.7877425398954575
+Gradient Boosting,0,3,4,TS1+FS2+TS4,stability,0.7472023809523809
+CNN (normal training),20261127,2,0,TS4+FS2,cooler,1.0
+CNN (normal training),20261127,2,0,TS4+FS2,valve,0.9982701348260365
+CNN (normal training),20261127,2,0,TS4+FS2,pump,0.664721323747611
+CNN (normal training),20261127,2,0,TS4+FS2,accumulator,0.4126603981925374
+CNN (normal training),20261127,2,0,TS4+FS2,stability,0.6367632711621234
+CNN (normal training),20261127,2,1,TS3+FS2,cooler,1.0
+CNN (normal training),20261127,2,1,TS3+FS2,valve,0.9982652696612377
+CNN (normal training),20261127,2,1,TS3+FS2,pump,0.5976985266758316
+CNN (normal training),20261127,2,1,TS3+FS2,accumulator,0.3441365247378885
+CNN (normal training),20261127,2,1,TS3+FS2,stability,0.646189869494852
+CNN (normal training),20261127,2,2,PS4+TS2,cooler,1.0
+CNN (normal training),20261127,2,2,PS4+TS2,valve,1.0
+CNN (normal training),20261127,2,2,PS4+TS2,pump,0.572432850710301
+CNN (normal training),20261127,2,2,PS4+TS2,accumulator,0.5170453434328472
+CNN (normal training),20261127,2,2,PS4+TS2,stability,0.6004743759234777
+CNN (normal training),20261127,2,3,PS4+VS1,cooler,1.0
+CNN (normal training),20261127,2,3,PS4+VS1,valve,1.0
+CNN (normal training),20261127,2,3,PS4+VS1,pump,0.7233034064824295
+CNN (normal training),20261127,2,3,PS4+VS1,accumulator,0.6444123207590916
+CNN (normal training),20261127,2,3,PS4+VS1,stability,0.7131690976341685
+CNN (normal training),20261127,2,4,PS1+TS3,cooler,1.0
+CNN (normal training),20261127,2,4,PS1+TS3,valve,0.9074875186014079
+CNN (normal training),20261127,2,4,PS1+TS3,pump,0.20460933108487914
+CNN (normal training),20261127,2,4,PS1+TS3,accumulator,0.3483790902139297
+CNN (normal training),20261127,2,4,PS1+TS3,stability,0.6275689586429374
+CNN (normal training),20261127,3,0,PS2+TS3+TS1,cooler,1.0
+CNN (normal training),20261127,3,0,PS2+TS3+TS1,valve,0.5592328046158994
+CNN (normal training),20261127,3,0,PS2+TS3+TS1,pump,0.4345566972252672
+CNN (normal training),20261127,3,0,PS2+TS3+TS1,accumulator,0.48652356980583544
+CNN (normal training),20261127,3,0,PS2+TS3+TS1,stability,0.5855775222341812
+CNN (normal training),20261127,3,1,PS5+PS4+TS1,cooler,0.8103400713007763
+CNN (normal training),20261127,3,1,PS5+PS4+TS1,valve,1.0
+CNN (normal training),20261127,3,1,PS5+PS4+TS1,pump,0.6667117866423128
+CNN (normal training),20261127,3,1,PS5+PS4+TS1,accumulator,0.49317396368524385
+CNN (normal training),20261127,3,1,PS5+PS4+TS1,stability,0.7448382290336313
+CNN (normal training),20261127,3,2,PS4+EPS1+TS4,cooler,0.5312626841196489
+CNN (normal training),20261127,3,2,PS4+EPS1+TS4,valve,0.9982701348260365
+CNN (normal training),20261127,3,2,PS4+EPS1+TS4,pump,0.3080965091327786
+CNN (normal training),20261127,3,2,PS4+EPS1+TS4,accumulator,0.24909554187667027
+CNN (normal training),20261127,3,2,PS4+EPS1+TS4,stability,0.6549882385498824
+CNN (normal training),20261127,3,3,EPS1+FS1+VS1,cooler,0.8588681032441393
+CNN (normal training),20261127,3,3,EPS1+FS1+VS1,valve,0.9460958028136264
+CNN (normal training),20261127,3,3,EPS1+FS1+VS1,pump,0.1545469998300187
+CNN (normal training),20261127,3,3,EPS1+FS1+VS1,accumulator,0.22408315406078935
+CNN (normal training),20261127,3,3,EPS1+FS1+VS1,stability,0.5326187830860728
+CNN (normal training),20261127,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (normal training),20261127,3,4,TS1+FS2+TS4,valve,0.9982701348260365
+CNN (normal training),20261127,3,4,TS1+FS2+TS4,pump,0.6676230572333943
+CNN (normal training),20261127,3,4,TS1+FS2+TS4,accumulator,0.41104615547353307
+CNN (normal training),20261127,3,4,TS1+FS2+TS4,stability,0.6776328144850365
+CNN (normal training),20261128,2,0,TS4+FS2,cooler,1.0
+CNN (normal training),20261128,2,0,TS4+FS2,valve,0.9921638931441645
+CNN (normal training),20261128,2,0,TS4+FS2,pump,0.7715546501609474
+CNN (normal training),20261128,2,0,TS4+FS2,accumulator,0.40083956396660236
+CNN (normal training),20261128,2,0,TS4+FS2,stability,0.7272304151834581
+CNN (normal training),20261128,2,1,TS3+FS2,cooler,1.0
+CNN (normal training),20261128,2,1,TS3+FS2,valve,0.9875836169473616
+CNN (normal training),20261128,2,1,TS3+FS2,pump,0.7170636949642475
+CNN (normal training),20261128,2,1,TS3+FS2,accumulator,0.3517536582285469
+CNN (normal training),20261128,2,1,TS3+FS2,stability,0.6710510419812745
+CNN (normal training),20261128,2,2,PS4+TS2,cooler,1.0
+CNN (normal training),20261128,2,2,PS4+TS2,valve,1.0
+CNN (normal training),20261128,2,2,PS4+TS2,pump,0.8236232601639434
+CNN (normal training),20261128,2,2,PS4+TS2,accumulator,0.568217845660959
+CNN (normal training),20261128,2,2,PS4+TS2,stability,0.6211413136683245
+CNN (normal training),20261128,2,3,PS4+VS1,cooler,0.744846401673854
+CNN (normal training),20261128,2,3,PS4+VS1,valve,1.0
+CNN (normal training),20261128,2,3,PS4+VS1,pump,0.7790002404411434
+CNN (normal training),20261128,2,3,PS4+VS1,accumulator,0.44278103339653213
+CNN (normal training),20261128,2,3,PS4+VS1,stability,0.6143831310151376
+CNN (normal training),20261128,2,4,PS1+TS3,cooler,0.6587004916161483
+CNN (normal training),20261128,2,4,PS1+TS3,valve,0.5753268360690236
+CNN (normal training),20261128,2,4,PS1+TS3,pump,0.21033129904097647
+CNN (normal training),20261128,2,4,PS1+TS3,accumulator,0.19667087295805177
+CNN (normal training),20261128,2,4,PS1+TS3,stability,0.3953013763644993
+CNN (normal training),20261128,3,0,PS2+TS3+TS1,cooler,0.9943356374807988
+CNN (normal training),20261128,3,0,PS2+TS3+TS1,valve,0.7190418401688439
+CNN (normal training),20261128,3,0,PS2+TS3+TS1,pump,0.43958726750551763
+CNN (normal training),20261128,3,0,PS2+TS3+TS1,accumulator,0.49091976303816315
+CNN (normal training),20261128,3,0,PS2+TS3+TS1,stability,0.5379859484777517
+CNN (normal training),20261128,3,1,PS5+PS4+TS1,cooler,0.5104994951825741
+CNN (normal training),20261128,3,1,PS5+PS4+TS1,valve,1.0
+CNN (normal training),20261128,3,1,PS5+PS4+TS1,pump,0.5873015873015873
+CNN (normal training),20261128,3,1,PS5+PS4+TS1,accumulator,0.3948205186842986
+CNN (normal training),20261128,3,1,PS5+PS4+TS1,stability,0.6756502185073614
+CNN (normal training),20261128,3,2,PS4+EPS1+TS4,cooler,0.5047735844080491
+CNN (normal training),20261128,3,2,PS4+EPS1+TS4,valve,0.936903698994498
+CNN (normal training),20261128,3,2,PS4+EPS1+TS4,pump,0.36099010399617254
+CNN (normal training),20261128,3,2,PS4+EPS1+TS4,accumulator,0.2554198268340157
+CNN (normal training),20261128,3,2,PS4+EPS1+TS4,stability,0.582741116751269
+CNN (normal training),20261128,3,3,EPS1+FS1+VS1,cooler,0.4776138629739642
+CNN (normal training),20261128,3,3,EPS1+FS1+VS1,valve,0.379748374350122
+CNN (normal training),20261128,3,3,EPS1+FS1+VS1,pump,0.15355805243445694
+CNN (normal training),20261128,3,3,EPS1+FS1+VS1,accumulator,0.2515682836547828
+CNN (normal training),20261128,3,3,EPS1+FS1+VS1,stability,0.6092366200768096
+CNN (normal training),20261128,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (normal training),20261128,3,4,TS1+FS2+TS4,valve,0.9962210594712904
+CNN (normal training),20261128,3,4,TS1+FS2+TS4,pump,0.685076092292587
+CNN (normal training),20261128,3,4,TS1+FS2+TS4,accumulator,0.3888690439625693
+CNN (normal training),20261128,3,4,TS1+FS2+TS4,stability,0.7441643323996265
+CNN (normal training),20261129,2,0,TS4+FS2,cooler,1.0
+CNN (normal training),20261129,2,0,TS4+FS2,valve,1.0
+CNN (normal training),20261129,2,0,TS4+FS2,pump,0.6722307024202759
+CNN (normal training),20261129,2,0,TS4+FS2,accumulator,0.37718695525299295
+CNN (normal training),20261129,2,0,TS4+FS2,stability,0.6794523637252046
+CNN (normal training),20261129,2,1,TS3+FS2,cooler,1.0
+CNN (normal training),20261129,2,1,TS3+FS2,valve,0.8960729947102433
+CNN (normal training),20261129,2,1,TS3+FS2,pump,0.7703018475149622
+CNN (normal training),20261129,2,1,TS3+FS2,accumulator,0.3716534870341717
+CNN (normal training),20261129,2,1,TS3+FS2,stability,0.7109169659053048
+CNN (normal training),20261129,2,2,PS4+TS2,cooler,1.0
+CNN (normal training),20261129,2,2,PS4+TS2,valve,1.0
+CNN (normal training),20261129,2,2,PS4+TS2,pump,0.4718079253428577
+CNN (normal training),20261129,2,2,PS4+TS2,accumulator,0.5668649783261704
+CNN (normal training),20261129,2,2,PS4+TS2,stability,0.6308662567483543
+CNN (normal training),20261129,2,3,PS4+VS1,cooler,0.9320571595356788
+CNN (normal training),20261129,2,3,PS4+VS1,valve,0.9798976608187134
+CNN (normal training),20261129,2,3,PS4+VS1,pump,0.7820301807858957
+CNN (normal training),20261129,2,3,PS4+VS1,accumulator,0.5657080105146652
+CNN (normal training),20261129,2,3,PS4+VS1,stability,0.7272304151834581
+CNN (normal training),20261129,2,4,PS1+TS3,cooler,0.35515402520341555
+CNN (normal training),20261129,2,4,PS1+TS3,valve,0.16727871939736347
+CNN (normal training),20261129,2,4,PS1+TS3,pump,0.2478835881977243
+CNN (normal training),20261129,2,4,PS1+TS3,accumulator,0.10270042596477844
+CNN (normal training),20261129,2,4,PS1+TS3,stability,0.34287507698138237
+CNN (normal training),20261129,3,0,PS2+TS3+TS1,cooler,0.764395033721445
+CNN (normal training),20261129,3,0,PS2+TS3+TS1,valve,0.48414451842312467
+CNN (normal training),20261129,3,0,PS2+TS3+TS1,pump,0.39243259866420205
+CNN (normal training),20261129,3,0,PS2+TS3+TS1,accumulator,0.44093440813033447
+CNN (normal training),20261129,3,0,PS2+TS3+TS1,stability,0.5396020031628888
+CNN (normal training),20261129,3,1,PS5+PS4+TS1,cooler,0.489461991693229
+CNN (normal training),20261129,3,1,PS5+PS4+TS1,valve,1.0
+CNN (normal training),20261129,3,1,PS5+PS4+TS1,pump,0.7301556487331252
+CNN (normal training),20261129,3,1,PS5+PS4+TS1,accumulator,0.4420160506660942
+CNN (normal training),20261129,3,1,PS5+PS4+TS1,stability,0.6015023967668567
+CNN (normal training),20261129,3,2,PS4+EPS1+TS4,cooler,0.5501757126122608
+CNN (normal training),20261129,3,2,PS4+EPS1+TS4,valve,0.9240003628447024
+CNN (normal training),20261129,3,2,PS4+EPS1+TS4,pump,0.24786010211111428
+CNN (normal training),20261129,3,2,PS4+EPS1+TS4,accumulator,0.25051867728415045
+CNN (normal training),20261129,3,2,PS4+EPS1+TS4,stability,0.6002269595525654
+CNN (normal training),20261129,3,3,EPS1+FS1+VS1,cooler,0.8084795321637427
+CNN (normal training),20261129,3,3,EPS1+FS1+VS1,valve,0.15287162162162163
+CNN (normal training),20261129,3,3,EPS1+FS1+VS1,pump,0.15650539391958154
+CNN (normal training),20261129,3,3,EPS1+FS1+VS1,accumulator,0.11575619862635
+CNN (normal training),20261129,3,3,EPS1+FS1+VS1,stability,0.4377564979480164
+CNN (normal training),20261129,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (normal training),20261129,3,4,TS1+FS2+TS4,valve,1.0
+CNN (normal training),20261129,3,4,TS1+FS2+TS4,pump,0.6846395408456298
+CNN (normal training),20261129,3,4,TS1+FS2+TS4,accumulator,0.37716932167866746
+CNN (normal training),20261129,3,4,TS1+FS2+TS4,stability,0.6396371882086167
+CNN (sensor-failure training),20261127,2,0,TS4+FS2,cooler,1.0
+CNN (sensor-failure training),20261127,2,0,TS4+FS2,valve,1.0
+CNN (sensor-failure training),20261127,2,0,TS4+FS2,pump,0.9004704197985376
+CNN (sensor-failure training),20261127,2,0,TS4+FS2,accumulator,0.6100332749785554
+CNN (sensor-failure training),20261127,2,0,TS4+FS2,stability,0.7390476190476191
+CNN (sensor-failure training),20261127,2,1,TS3+FS2,cooler,1.0
+CNN (sensor-failure training),20261127,2,1,TS3+FS2,valve,0.9982701348260365
+CNN (sensor-failure training),20261127,2,1,TS3+FS2,pump,0.8474062413456352
+CNN (sensor-failure training),20261127,2,1,TS3+FS2,accumulator,0.6012917082010103
+CNN (sensor-failure training),20261127,2,1,TS3+FS2,stability,0.7444458700565529
+CNN (sensor-failure training),20261127,2,2,PS4+TS2,cooler,1.0
+CNN (sensor-failure training),20261127,2,2,PS4+TS2,valve,1.0
+CNN (sensor-failure training),20261127,2,2,PS4+TS2,pump,0.8538653996112066
+CNN (sensor-failure training),20261127,2,2,PS4+TS2,accumulator,0.6445125437726203
+CNN (sensor-failure training),20261127,2,2,PS4+TS2,stability,0.7362298171446036
+CNN (sensor-failure training),20261127,2,3,PS4+VS1,cooler,1.0
+CNN (sensor-failure training),20261127,2,3,PS4+VS1,valve,1.0
+CNN (sensor-failure training),20261127,2,3,PS4+VS1,pump,0.7191099962839093
+CNN (sensor-failure training),20261127,2,3,PS4+VS1,accumulator,0.6669315330864062
+CNN (sensor-failure training),20261127,2,3,PS4+VS1,stability,0.731000231000231
+CNN (sensor-failure training),20261127,2,4,PS1+TS3,cooler,1.0
+CNN (sensor-failure training),20261127,2,4,PS1+TS3,valve,0.9982701348260365
+CNN (sensor-failure training),20261127,2,4,PS1+TS3,pump,0.6586410587271189
+CNN (sensor-failure training),20261127,2,4,PS1+TS3,accumulator,0.6043492127941866
+CNN (sensor-failure training),20261127,2,4,PS1+TS3,stability,0.7111088473488514
+CNN (sensor-failure training),20261127,3,0,PS2+TS3+TS1,cooler,1.0
+CNN (sensor-failure training),20261127,3,0,PS2+TS3+TS1,valve,0.9965354511970534
+CNN (sensor-failure training),20261127,3,0,PS2+TS3+TS1,pump,0.9270193956313619
+CNN (sensor-failure training),20261127,3,0,PS2+TS3+TS1,accumulator,0.6075422785936805
+CNN (sensor-failure training),20261127,3,0,PS2+TS3+TS1,stability,0.7446034737431875
+CNN (sensor-failure training),20261127,3,1,PS5+PS4+TS1,cooler,1.0
+CNN (sensor-failure training),20261127,3,1,PS5+PS4+TS1,valve,1.0
+CNN (sensor-failure training),20261127,3,1,PS5+PS4+TS1,pump,0.8488349885408709
+CNN (sensor-failure training),20261127,3,1,PS5+PS4+TS1,accumulator,0.6500696937303074
+CNN (sensor-failure training),20261127,3,1,PS5+PS4+TS1,stability,0.7489687185799796
+CNN (sensor-failure training),20261127,3,2,PS4+EPS1+TS4,cooler,1.0
+CNN (sensor-failure training),20261127,3,2,PS4+EPS1+TS4,valve,1.0
+CNN (sensor-failure training),20261127,3,2,PS4+EPS1+TS4,pump,0.5727257903065673
+CNN (sensor-failure training),20261127,3,2,PS4+EPS1+TS4,accumulator,0.5601683100920459
+CNN (sensor-failure training),20261127,3,2,PS4+EPS1+TS4,stability,0.6980605348222158
+CNN (sensor-failure training),20261127,3,3,EPS1+FS1+VS1,cooler,1.0
+CNN (sensor-failure training),20261127,3,3,EPS1+FS1+VS1,valve,1.0
+CNN (sensor-failure training),20261127,3,3,EPS1+FS1+VS1,pump,0.27605301207862154
+CNN (sensor-failure training),20261127,3,3,EPS1+FS1+VS1,accumulator,0.46913603446741425
+CNN (sensor-failure training),20261127,3,3,EPS1+FS1+VS1,stability,0.5907068395626748
+CNN (sensor-failure training),20261127,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (sensor-failure training),20261127,3,4,TS1+FS2+TS4,valve,1.0
+CNN (sensor-failure training),20261127,3,4,TS1+FS2+TS4,pump,0.8937768154358544
+CNN (sensor-failure training),20261127,3,4,TS1+FS2+TS4,accumulator,0.6225769101902695
+CNN (sensor-failure training),20261127,3,4,TS1+FS2+TS4,stability,0.7230884730884731
+CNN (sensor-failure training),20261128,2,0,TS4+FS2,cooler,1.0
+CNN (sensor-failure training),20261128,2,0,TS4+FS2,valve,1.0
+CNN (sensor-failure training),20261128,2,0,TS4+FS2,pump,0.9293792088551914
+CNN (sensor-failure training),20261128,2,0,TS4+FS2,accumulator,0.5962304551420735
+CNN (sensor-failure training),20261128,2,0,TS4+FS2,stability,0.7361019055509528
+CNN (sensor-failure training),20261128,2,1,TS3+FS2,cooler,1.0
+CNN (sensor-failure training),20261128,2,1,TS3+FS2,valve,1.0
+CNN (sensor-failure training),20261128,2,1,TS3+FS2,pump,0.9027705452794826
+CNN (sensor-failure training),20261128,2,1,TS3+FS2,accumulator,0.6213560535602658
+CNN (sensor-failure training),20261128,2,1,TS3+FS2,stability,0.7217796107101572
+CNN (sensor-failure training),20261128,2,2,PS4+TS2,cooler,1.0
+CNN (sensor-failure training),20261128,2,2,PS4+TS2,valve,1.0
+CNN (sensor-failure training),20261128,2,2,PS4+TS2,pump,0.8415327405106138
+CNN (sensor-failure training),20261128,2,2,PS4+TS2,accumulator,0.6257576659283023
+CNN (sensor-failure training),20261128,2,2,PS4+TS2,stability,0.7667990597389965
+CNN (sensor-failure training),20261128,2,3,PS4+VS1,cooler,1.0
+CNN (sensor-failure training),20261128,2,3,PS4+VS1,valve,1.0
+CNN (sensor-failure training),20261128,2,3,PS4+VS1,pump,0.8571042661762306
+CNN (sensor-failure training),20261128,2,3,PS4+VS1,accumulator,0.6359178929920299
+CNN (sensor-failure training),20261128,2,3,PS4+VS1,stability,0.7446034737431875
+CNN (sensor-failure training),20261128,2,4,PS1+TS3,cooler,1.0
+CNN (sensor-failure training),20261128,2,4,PS1+TS3,valve,1.0
+CNN (sensor-failure training),20261128,2,4,PS1+TS3,pump,0.7325086034054523
+CNN (sensor-failure training),20261128,2,4,PS1+TS3,accumulator,0.5463640960840266
+CNN (sensor-failure training),20261128,2,4,PS1+TS3,stability,0.7445464752586415
+CNN (sensor-failure training),20261128,3,0,PS2+TS3+TS1,cooler,1.0
+CNN (sensor-failure training),20261128,3,0,PS2+TS3+TS1,valve,0.9982652696612377
+CNN (sensor-failure training),20261128,3,0,PS2+TS3+TS1,pump,0.9179817866074161
+CNN (sensor-failure training),20261128,3,0,PS2+TS3+TS1,accumulator,0.604920713145461
+CNN (sensor-failure training),20261128,3,0,PS2+TS3+TS1,stability,0.7245077503142019
+CNN (sensor-failure training),20261128,3,1,PS5+PS4+TS1,cooler,1.0
+CNN (sensor-failure training),20261128,3,1,PS5+PS4+TS1,valve,1.0
+CNN (sensor-failure training),20261128,3,1,PS5+PS4+TS1,pump,0.9202412801317695
+CNN (sensor-failure training),20261128,3,1,PS5+PS4+TS1,accumulator,0.6277021341755791
+CNN (sensor-failure training),20261128,3,1,PS5+PS4+TS1,stability,0.7361404833836858
+CNN (sensor-failure training),20261128,3,2,PS4+EPS1+TS4,cooler,1.0
+CNN (sensor-failure training),20261128,3,2,PS4+EPS1+TS4,valve,1.0
+CNN (sensor-failure training),20261128,3,2,PS4+EPS1+TS4,pump,0.7567711099309612
+CNN (sensor-failure training),20261128,3,2,PS4+EPS1+TS4,accumulator,0.5786446655574717
+CNN (sensor-failure training),20261128,3,2,PS4+EPS1+TS4,stability,0.7663771353351216
+CNN (sensor-failure training),20261128,3,3,EPS1+FS1+VS1,cooler,1.0
+CNN (sensor-failure training),20261128,3,3,EPS1+FS1+VS1,valve,1.0
+CNN (sensor-failure training),20261128,3,3,EPS1+FS1+VS1,pump,0.32023949766698995
+CNN (sensor-failure training),20261128,3,3,EPS1+FS1+VS1,accumulator,0.500842520243965
+CNN (sensor-failure training),20261128,3,3,EPS1+FS1+VS1,stability,0.6926014938620022
+CNN (sensor-failure training),20261128,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (sensor-failure training),20261128,3,4,TS1+FS2+TS4,valve,1.0
+CNN (sensor-failure training),20261128,3,4,TS1+FS2+TS4,pump,0.9292708228514565
+CNN (sensor-failure training),20261128,3,4,TS1+FS2+TS4,accumulator,0.6029883477807529
+CNN (sensor-failure training),20261128,3,4,TS1+FS2+TS4,stability,0.7445464752586415
+CNN (sensor-failure training),20261129,2,0,TS4+FS2,cooler,1.0
+CNN (sensor-failure training),20261129,2,0,TS4+FS2,valve,1.0
+CNN (sensor-failure training),20261129,2,0,TS4+FS2,pump,0.8513927150290787
+CNN (sensor-failure training),20261129,2,0,TS4+FS2,accumulator,0.578626837546329
+CNN (sensor-failure training),20261129,2,0,TS4+FS2,stability,0.7445464752586415
+CNN (sensor-failure training),20261129,2,1,TS3+FS2,cooler,1.0
+CNN (sensor-failure training),20261129,2,1,TS3+FS2,valve,1.0
+CNN (sensor-failure training),20261129,2,1,TS3+FS2,pump,0.8613285757148704
+CNN (sensor-failure training),20261129,2,1,TS3+FS2,accumulator,0.5509402060866496
+CNN (sensor-failure training),20261129,2,1,TS3+FS2,stability,0.7417942881860408
+CNN (sensor-failure training),20261129,2,2,PS4+TS2,cooler,1.0
+CNN (sensor-failure training),20261129,2,2,PS4+TS2,valve,1.0
+CNN (sensor-failure training),20261129,2,2,PS4+TS2,pump,0.7353565534502268
+CNN (sensor-failure training),20261129,2,2,PS4+TS2,accumulator,0.6212666912688707
+CNN (sensor-failure training),20261129,2,2,PS4+TS2,stability,0.7553571428571428
+CNN (sensor-failure training),20261129,2,3,PS4+VS1,cooler,1.0
+CNN (sensor-failure training),20261129,2,3,PS4+VS1,valve,1.0
+CNN (sensor-failure training),20261129,2,3,PS4+VS1,pump,0.7301470977121959
+CNN (sensor-failure training),20261129,2,3,PS4+VS1,accumulator,0.6147992652529526
+CNN (sensor-failure training),20261129,2,3,PS4+VS1,stability,0.715676883780332
+CNN (sensor-failure training),20261129,2,4,PS1+TS3,cooler,1.0
+CNN (sensor-failure training),20261129,2,4,PS1+TS3,valve,1.0
+CNN (sensor-failure training),20261129,2,4,PS1+TS3,pump,0.6170498992640554
+CNN (sensor-failure training),20261129,2,4,PS1+TS3,accumulator,0.49666594646917406
+CNN (sensor-failure training),20261129,2,4,PS1+TS3,stability,0.6942261038330907
+CNN (sensor-failure training),20261129,3,0,PS2+TS3+TS1,cooler,1.0
+CNN (sensor-failure training),20261129,3,0,PS2+TS3+TS1,valve,0.9941377261379569
+CNN (sensor-failure training),20261129,3,0,PS2+TS3+TS1,pump,0.8533300923675254
+CNN (sensor-failure training),20261129,3,0,PS2+TS3+TS1,accumulator,0.5489297934921011
+CNN (sensor-failure training),20261129,3,0,PS2+TS3+TS1,stability,0.7363330405345387
+CNN (sensor-failure training),20261129,3,1,PS5+PS4+TS1,cooler,1.0
+CNN (sensor-failure training),20261129,3,1,PS5+PS4+TS1,valve,1.0
+CNN (sensor-failure training),20261129,3,1,PS5+PS4+TS1,pump,0.8062979113058271
+CNN (sensor-failure training),20261129,3,1,PS5+PS4+TS1,accumulator,0.5953592648120385
+CNN (sensor-failure training),20261129,3,1,PS5+PS4+TS1,stability,0.7390476190476191
+CNN (sensor-failure training),20261129,3,2,PS4+EPS1+TS4,cooler,1.0
+CNN (sensor-failure training),20261129,3,2,PS4+EPS1+TS4,valve,1.0
+CNN (sensor-failure training),20261129,3,2,PS4+EPS1+TS4,pump,0.6088381731761064
+CNN (sensor-failure training),20261129,3,2,PS4+EPS1+TS4,accumulator,0.5786829152473472
+CNN (sensor-failure training),20261129,3,2,PS4+EPS1+TS4,stability,0.79976542764345
+CNN (sensor-failure training),20261129,3,3,EPS1+FS1+VS1,cooler,1.0
+CNN (sensor-failure training),20261129,3,3,EPS1+FS1+VS1,valve,1.0
+CNN (sensor-failure training),20261129,3,3,EPS1+FS1+VS1,pump,0.2947939121160083
+CNN (sensor-failure training),20261129,3,3,EPS1+FS1+VS1,accumulator,0.4581171100238114
+CNN (sensor-failure training),20261129,3,3,EPS1+FS1+VS1,stability,0.6514435221941538
+CNN (sensor-failure training),20261129,3,4,TS1+FS2+TS4,cooler,1.0
+CNN (sensor-failure training),20261129,3,4,TS1+FS2+TS4,valve,1.0
+CNN (sensor-failure training),20261129,3,4,TS1+FS2+TS4,pump,0.8712755267026105
+CNN (sensor-failure training),20261129,3,4,TS1+FS2+TS4,accumulator,0.5964372224450931
+CNN (sensor-failure training),20261129,3,4,TS1+FS2+TS4,stability,0.736248263972032

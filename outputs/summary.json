@@ -1,0 +1,454 @@
+{
+  "quick_run": false,
+  "dataset": {
+    "source_page": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+    "archive_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+    "doi": "https://doi.org/10.24432/C5CW21",
+    "expected_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+    "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+    "sha256_matches": true,
+    "cycles": 2205,
+    "time_steps": 600,
+    "channels": 21,
+    "physical_sensors": [
+      "PS1",
+      "PS2",
+      "PS3",
+      "PS4",
+      "PS5",
+      "PS6",
+      "EPS1",
+      "FS1",
+      "FS2",
+      "TS1",
+      "TS2",
+      "TS3",
+      "TS4",
+      "VS1"
+    ],
+    "excluded_virtual_channels": {
+      "CE": "Cooling efficiency (virtual). It is essentially the cooler label itself, so using it would let the model read the answer.",
+      "CP": "Cooling power (virtual), calculated from other measurements.",
+      "SE": "Efficiency factor (virtual), calculated from other measurements."
+    },
+    "class_counts": {
+      "cooler": {
+        "Close to total failure": 732,
+        "Reduced efficiency": 732,
+        "Full efficiency": 741
+      },
+      "valve": {
+        "Close to total failure": 360,
+        "Severe lag": 360,
+        "Small lag": 360,
+        "Optimal switching": 1125
+      },
+      "pump": {
+        "No leakage": 1221,
+        "Weak leakage": 492,
+        "Severe leakage": 492
+      },
+      "accumulator": {
+        "Close to total failure": 808,
+        "Severely reduced pressure": 399,
+        "Slightly reduced pressure": 399,
+        "Optimal pressure": 599
+      },
+      "stability": {
+        "Stable operation": 1449,
+        "Not yet stable": 756
+      }
+    }
+  },
+  "split": {
+    "strategy": "whole experimental blocks (same cooler/valve/pump/accumulator settings) assigned to one split only",
+    "n_blocks": 194,
+    "blocks_per_split": {
+      "train": 110,
+      "validation": 33,
+      "test": 51
+    },
+    "cycles_per_split": {
+      "train": 1337,
+      "validation": 457,
+      "test": 411
+    },
+    "worst_class_coverage_ratio": 0.556,
+    "block_overlap": 0
+  },
+  "summary_table": [
+    {
+      "model": "Random Forest",
+      "target": "cooler",
+      "clean_macro_f1_mean": 1.0,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 1.0,
+      "one_sensor_failed_avg_f1": 1.0,
+      "one_sensor_failed_worst_f1": 1.0,
+      "worst_failed_sensor": "none",
+      "three_sensors_failed_avg_f1": 1.0,
+      "noise_0.25_f1": 0.5492
+    },
+    {
+      "model": "Random Forest",
+      "target": "valve",
+      "clean_macro_f1_mean": 0.9772,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.9805,
+      "one_sensor_failed_avg_f1": 0.9175,
+      "one_sensor_failed_worst_f1": 0.0736,
+      "worst_failed_sensor": "PS2",
+      "three_sensors_failed_avg_f1": 0.8067,
+      "noise_0.25_f1": 0.3551
+    },
+    {
+      "model": "Random Forest",
+      "target": "pump",
+      "clean_macro_f1_mean": 0.9883,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.9903,
+      "one_sensor_failed_avg_f1": 0.9624,
+      "one_sensor_failed_worst_f1": 0.6066,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.9153,
+      "noise_0.25_f1": 0.2983
+    },
+    {
+      "model": "Random Forest",
+      "target": "accumulator",
+      "clean_macro_f1_mean": 0.8532,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.8564,
+      "one_sensor_failed_avg_f1": 0.8406,
+      "one_sensor_failed_worst_f1": 0.7537,
+      "worst_failed_sensor": "FS2",
+      "three_sensors_failed_avg_f1": 0.8449,
+      "noise_0.25_f1": 0.2585
+    },
+    {
+      "model": "Random Forest",
+      "target": "stability",
+      "clean_macro_f1_mean": 0.5844,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.7956,
+      "one_sensor_failed_avg_f1": 0.5696,
+      "one_sensor_failed_worst_f1": 0.4378,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.5662,
+      "noise_0.25_f1": 0.4378
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "cooler",
+      "clean_macro_f1_mean": 1.0,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 1.0,
+      "one_sensor_failed_avg_f1": 1.0,
+      "one_sensor_failed_worst_f1": 1.0,
+      "worst_failed_sensor": "none",
+      "three_sensors_failed_avg_f1": 0.9813,
+      "noise_0.25_f1": 0.1598
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "valve",
+      "clean_macro_f1_mean": 0.9908,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.9927,
+      "one_sensor_failed_avg_f1": 0.9241,
+      "one_sensor_failed_worst_f1": 0.0538,
+      "worst_failed_sensor": "PS2",
+      "three_sensors_failed_avg_f1": 0.8034,
+      "noise_0.25_f1": 0.1114
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "pump",
+      "clean_macro_f1_mean": 0.9735,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.9781,
+      "one_sensor_failed_avg_f1": 0.9017,
+      "one_sensor_failed_worst_f1": 0.4049,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.7559,
+      "noise_0.25_f1": 0.8894
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "accumulator",
+      "clean_macro_f1_mean": 0.8562,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.8613,
+      "one_sensor_failed_avg_f1": 0.8242,
+      "one_sensor_failed_worst_f1": 0.5962,
+      "worst_failed_sensor": "PS1",
+      "three_sensors_failed_avg_f1": 0.8124,
+      "noise_0.25_f1": 0.1758
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "stability",
+      "clean_macro_f1_mean": 0.7099,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 0.837,
+      "one_sensor_failed_avg_f1": 0.6925,
+      "one_sensor_failed_worst_f1": 0.4378,
+      "worst_failed_sensor": "PS2",
+      "three_sensors_failed_avg_f1": 0.6576,
+      "noise_0.25_f1": 0.4378
+    },
+    {
+      "model": "CNN (normal training)",
+      "target": "cooler",
+      "clean_macro_f1_mean": 1.0,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 1.0,
+      "one_sensor_failed_avg_f1": 0.9467,
+      "one_sensor_failed_worst_f1": 0.7287,
+      "worst_failed_sensor": "PS1",
+      "three_sensors_failed_avg_f1": 0.7533,
+      "noise_0.25_f1": 1.0
+    },
+    {
+      "model": "CNN (normal training)",
+      "target": "valve",
+      "clean_macro_f1_mean": 0.9975,
+      "clean_macro_f1_std": 0.0018,
+      "clean_accuracy_mean": 0.9984,
+      "one_sensor_failed_avg_f1": 0.9124,
+      "one_sensor_failed_worst_f1": 0.4072,
+      "worst_failed_sensor": "PS1",
+      "three_sensors_failed_avg_f1": 0.8063,
+      "noise_0.25_f1": 0.9962
+    },
+    {
+      "model": "CNN (normal training)",
+      "target": "pump",
+      "clean_macro_f1_mean": 0.9873,
+      "clean_macro_f1_std": 0.005,
+      "clean_accuracy_mean": 0.9895,
+      "one_sensor_failed_avg_f1": 0.5822,
+      "one_sensor_failed_worst_f1": 0.1532,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.4446,
+      "noise_0.25_f1": 0.8763
+    },
+    {
+      "model": "CNN (normal training)",
+      "target": "accumulator",
+      "clean_macro_f1_mean": 0.6527,
+      "clean_macro_f1_std": 0.0548,
+      "clean_accuracy_mean": 0.6569,
+      "one_sensor_failed_avg_f1": 0.4783,
+      "one_sensor_failed_worst_f1": 0.2304,
+      "worst_failed_sensor": "PS1",
+      "three_sensors_failed_avg_f1": 0.3515,
+      "noise_0.25_f1": 0.6132
+    },
+    {
+      "model": "CNN (normal training)",
+      "target": "stability",
+      "clean_macro_f1_mean": 0.6936,
+      "clean_macro_f1_std": 0.0236,
+      "clean_accuracy_mean": 0.8313,
+      "one_sensor_failed_avg_f1": 0.615,
+      "one_sensor_failed_worst_f1": 0.3873,
+      "worst_failed_sensor": "PS1",
+      "three_sensors_failed_avg_f1": 0.6109,
+      "noise_0.25_f1": 0.7457
+    },
+    {
+      "model": "CNN (sensor-failure training)",
+      "target": "cooler",
+      "clean_macro_f1_mean": 1.0,
+      "clean_macro_f1_std": 0.0,
+      "clean_accuracy_mean": 1.0,
+      "one_sensor_failed_avg_f1": 1.0,
+      "one_sensor_failed_worst_f1": 1.0,
+      "worst_failed_sensor": "none",
+      "three_sensors_failed_avg_f1": 1.0,
+      "noise_0.25_f1": 1.0
+    },
+    {
+      "model": "CNN (sensor-failure training)",
+      "target": "valve",
+      "clean_macro_f1_mean": 0.9994,
+      "clean_macro_f1_std": 0.0008,
+      "clean_accuracy_mean": 0.9992,
+      "one_sensor_failed_avg_f1": 0.9995,
+      "one_sensor_failed_worst_f1": 0.9969,
+      "worst_failed_sensor": "PS2",
+      "three_sensors_failed_avg_f1": 0.9993,
+      "noise_0.25_f1": 1.0
+    },
+    {
+      "model": "CNN (sensor-failure training)",
+      "target": "pump",
+      "clean_macro_f1_mean": 0.8962,
+      "clean_macro_f1_std": 0.0304,
+      "clean_accuracy_mean": 0.9124,
+      "one_sensor_failed_avg_f1": 0.8258,
+      "one_sensor_failed_worst_f1": 0.4524,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.7198,
+      "noise_0.25_f1": 0.6464
+    },
+    {
+      "model": "CNN (sensor-failure training)",
+      "target": "accumulator",
+      "clean_macro_f1_mean": 0.6043,
+      "clean_macro_f1_std": 0.0182,
+      "clean_accuracy_mean": 0.6075,
+      "one_sensor_failed_avg_f1": 0.5855,
+      "one_sensor_failed_worst_f1": 0.4852,
+      "worst_failed_sensor": "PS6",
+      "three_sensors_failed_avg_f1": 0.5735,
+      "noise_0.25_f1": 0.6034
+    },
+    {
+      "model": "CNN (sensor-failure training)",
+      "target": "stability",
+      "clean_macro_f1_mean": 0.7282,
+      "clean_macro_f1_std": 0.0098,
+      "clean_accuracy_mean": 0.8459,
+      "one_sensor_failed_avg_f1": 0.7321,
+      "one_sensor_failed_worst_f1": 0.6809,
+      "worst_failed_sensor": "FS1",
+      "three_sensors_failed_avg_f1": 0.7222,
+      "noise_0.25_f1": 0.7629
+    }
+  ],
+  "pipeline_version": "v3.2",
+  "cnn_design_selection_on_validation": {
+    "cnn_10hz": {
+      "mean_macro_f1": 0.9183628727478392,
+      "cooler": 0.9017718062725671,
+      "valve": 0.9930425024667806,
+      "pump": 1.0,
+      "accumulator": 0.7716991050363854,
+      "stability": 0.925300949963463,
+      "seconds": 163.45356941223145
+    },
+    "hybrid_10hz": {
+      "mean_macro_f1": 0.8850344549738821,
+      "cooler": 0.9064805634661135,
+      "valve": 0.9951150190958344,
+      "pump": 0.9949837761992458,
+      "accumulator": 0.5879295803864769,
+      "stability": 0.9406633357217395,
+      "seconds": 130.73905396461487
+    }
+  },
+  "cnn_design_used": "cnn_10hz",
+  "best_seeds": {
+    "CNN (normal training)": 20261129,
+    "CNN (sensor-failure training)": 20261128
+  },
+  "explanations": {
+    "top_sensors_gradient_x_input": {
+      "cooler": [
+        "FS1",
+        "PS1",
+        "PS6"
+      ],
+      "valve": [
+        "FS1",
+        "PS1",
+        "PS3"
+      ],
+      "pump": [
+        "FS1",
+        "PS1",
+        "PS6"
+      ],
+      "accumulator": [
+        "FS1",
+        "PS1",
+        "PS6"
+      ],
+      "stability": [
+        "FS1",
+        "PS1",
+        "PS3"
+      ]
+    },
+    "peak_attention_second": {
+      "cooler": 50,
+      "valve": 9,
+      "pump": 40,
+      "accumulator": 10,
+      "stability": 8
+    },
+    "top_sensors_occlusion": {
+      "cooler": [
+        "PS1",
+        "PS5",
+        "TS4"
+      ],
+      "valve": [
+        "PS1",
+        "PS2",
+        "PS3"
+      ],
+      "pump": [
+        "FS1",
+        "PS3",
+        "PS1"
+      ],
+      "accumulator": [
+        "PS1",
+        "PS6",
+        "FS2"
+      ],
+      "stability": [
+        "PS1",
+        "PS3",
+        "FS1"
+      ]
+    }
+  },
+  "edge": [
+    {
+      "version": "Keras float32 (reference)",
+      "size_kb": 4019.3046875,
+      "latency_ms": 2.33337229999961,
+      "mean_macro_f1": 0.8479173350422602
+    },
+    {
+      "version": "TFLite float32",
+      "size_kb": 1288.234375,
+      "latency_ms": 1.4949812899999415,
+      "mean_macro_f1": 0.8479173350422602
+    },
+    {
+      "version": "TFLite dynamic-range (int8 weights)",
+      "size_kb": 361.6875,
+      "latency_ms": 1.4539422350003406,
+      "mean_macro_f1": 0.8470007135518397
+    },
+    {
+      "version": "TFLite full int8",
+      "size_kb": 372.1015625,
+      "latency_ms": 1.549785569999358,
+      "mean_macro_f1": 0.7812318655425674
+    }
+  ],
+  "timing_seconds": {
+    "Random Forest": 13.9,
+    "Gradient Boosting": 14.7,
+    "CNN (normal training) seed 20261127": 130.2,
+    "CNN (normal training) seed 20261128": 173.6,
+    "CNN (normal training) seed 20261129": 170.1,
+    "CNN (sensor-failure training) seed 20261127": 172.9,
+    "CNN (sensor-failure training) seed 20261128": 166.0,
+    "CNN (sensor-failure training) seed 20261129": 169.5
+  },
+  "total_minutes": 24.5,
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "tensorflow": "2.21.0"
+  }
+}

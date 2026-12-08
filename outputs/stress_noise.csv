@@ -1,0 +1,121 @@
+model,seed,noise_std,target,macro_f1
+Random Forest,0,0.1,cooler,0.7779625082967631
+Random Forest,0,0.1,valve,0.9330193609338809
+Random Forest,0,0.1,pump,0.4736915283790284
+Random Forest,0,0.1,accumulator,0.27535570761377215
+Random Forest,0,0.1,stability,0.460462852338599
+Random Forest,0,0.25,cooler,0.5491881566380133
+Random Forest,0,0.25,valve,0.35514676609412243
+Random Forest,0,0.25,pump,0.29830210813092994
+Random Forest,0,0.25,accumulator,0.25853532367720955
+Random Forest,0,0.25,stability,0.4377564979480164
+Random Forest,0,0.5,cooler,0.5491881566380133
+Random Forest,0,0.5,valve,0.20161443550817137
+Random Forest,0,0.5,pump,0.21033129904097647
+Random Forest,0,0.5,accumulator,0.12841962841962842
+Random Forest,0,0.5,stability,0.4377564979480164
+Gradient Boosting,0,0.1,cooler,0.5393340612510998
+Gradient Boosting,0,0.1,valve,0.44142759474949295
+Gradient Boosting,0,0.1,pump,0.9387213659940933
+Gradient Boosting,0,0.1,accumulator,0.29077368830442124
+Gradient Boosting,0,0.1,stability,0.5089740596805867
+Gradient Boosting,0,0.25,cooler,0.15976937401518407
+Gradient Boosting,0,0.25,valve,0.11140676774776584
+Gradient Boosting,0,0.25,pump,0.8894437551950588
+Gradient Boosting,0,0.25,accumulator,0.1757682146829811
+Gradient Boosting,0,0.25,stability,0.4377564979480164
+Gradient Boosting,0,0.5,cooler,0.14376590330788805
+Gradient Boosting,0,0.5,valve,0.09453428090774882
+Gradient Boosting,0,0.5,pump,0.7735573110574561
+Gradient Boosting,0,0.5,accumulator,0.11169158878504673
+Gradient Boosting,0,0.5,stability,0.4377564979480164
+CNN (normal training),20261127,0.1,cooler,1.0
+CNN (normal training),20261127,0.1,valve,1.0
+CNN (normal training),20261127,0.1,pump,0.979582608917165
+CNN (normal training),20261127,0.1,accumulator,0.6010542885743403
+CNN (normal training),20261127,0.1,stability,0.7278561605460194
+CNN (normal training),20261127,0.25,cooler,1.0
+CNN (normal training),20261127,0.25,valve,0.9962210594712904
+CNN (normal training),20261127,0.25,pump,0.904990142616941
+CNN (normal training),20261127,0.25,accumulator,0.5968739007654439
+CNN (normal training),20261127,0.25,stability,0.7459803514598036
+CNN (normal training),20261127,0.5,cooler,0.9971710270011087
+CNN (normal training),20261127,0.5,valve,0.9962210594712904
+CNN (normal training),20261127,0.5,pump,0.5593456690801824
+CNN (normal training),20261127,0.5,accumulator,0.39529912361507447
+CNN (normal training),20261127,0.5,stability,0.7297632963179427
+CNN (normal training),20261128,0.1,cooler,1.0
+CNN (normal training),20261128,0.1,valve,0.9962210594712904
+CNN (normal training),20261128,0.1,pump,0.9882906376233573
+CNN (normal training),20261128,0.1,accumulator,0.6341140059127864
+CNN (normal training),20261128,0.1,stability,0.6725885832142038
+CNN (normal training),20261128,0.25,cooler,1.0
+CNN (normal training),20261128,0.25,valve,0.9962210594712904
+CNN (normal training),20261128,0.25,pump,0.9117506986017042
+CNN (normal training),20261128,0.25,accumulator,0.5916414329830378
+CNN (normal training),20261128,0.25,stability,0.7574986700198287
+CNN (normal training),20261128,0.5,cooler,0.8282276862922023
+CNN (normal training),20261128,0.5,valve,0.9962210594712904
+CNN (normal training),20261128,0.5,pump,0.6277644123674597
+CNN (normal training),20261128,0.5,accumulator,0.4115093334781048
+CNN (normal training),20261128,0.5,stability,0.7314842311575696
+CNN (normal training),20261129,0.1,cooler,1.0
+CNN (normal training),20261129,0.1,valve,0.9962210594712904
+CNN (normal training),20261129,0.1,pump,0.9571143556740308
+CNN (normal training),20261129,0.1,accumulator,0.7167498491870283
+CNN (normal training),20261129,0.1,stability,0.7186028629512202
+CNN (normal training),20261129,0.25,cooler,1.0
+CNN (normal training),20261129,0.25,valve,0.9962210594712904
+CNN (normal training),20261129,0.25,pump,0.8121643007413243
+CNN (normal training),20261129,0.25,accumulator,0.650996984394089
+CNN (normal training),20261129,0.25,stability,0.7335206397233629
+CNN (normal training),20261129,0.5,cooler,0.9233309870593969
+CNN (normal training),20261129,0.5,valve,0.9962210594712904
+CNN (normal training),20261129,0.5,pump,0.5175629534784464
+CNN (normal training),20261129,0.5,accumulator,0.4715379121140475
+CNN (normal training),20261129,0.5,stability,0.7307880530940137
+CNN (sensor-failure training),20261127,0.1,cooler,1.0
+CNN (sensor-failure training),20261127,0.1,valve,0.9982701348260365
+CNN (sensor-failure training),20261127,0.1,pump,0.8631732168850071
+CNN (sensor-failure training),20261127,0.1,accumulator,0.6477773004320446
+CNN (sensor-failure training),20261127,0.1,stability,0.7362298171446036
+CNN (sensor-failure training),20261127,0.25,cooler,1.0
+CNN (sensor-failure training),20261127,0.25,valve,1.0
+CNN (sensor-failure training),20261127,0.25,pump,0.6431775906999735
+CNN (sensor-failure training),20261127,0.25,accumulator,0.6327147525676937
+CNN (sensor-failure training),20261127,0.25,stability,0.7867151011935651
+CNN (sensor-failure training),20261127,0.5,cooler,0.9327910218025023
+CNN (sensor-failure training),20261127,0.5,valve,1.0
+CNN (sensor-failure training),20261127,0.5,pump,0.34107716005071165
+CNN (sensor-failure training),20261127,0.5,accumulator,0.5493093826661622
+CNN (sensor-failure training),20261127,0.5,stability,0.7185283916434089
+CNN (sensor-failure training),20261128,0.1,cooler,1.0
+CNN (sensor-failure training),20261128,0.1,valve,1.0
+CNN (sensor-failure training),20261128,0.1,pump,0.8438140951920161
+CNN (sensor-failure training),20261128,0.1,accumulator,0.6163970720114789
+CNN (sensor-failure training),20261128,0.1,stability,0.7275890637945319
+CNN (sensor-failure training),20261128,0.25,cooler,1.0
+CNN (sensor-failure training),20261128,0.25,valve,1.0
+CNN (sensor-failure training),20261128,0.25,pump,0.6350800227475831
+CNN (sensor-failure training),20261128,0.25,accumulator,0.6018634869314786
+CNN (sensor-failure training),20261128,0.25,stability,0.7472023809523809
+CNN (sensor-failure training),20261128,0.5,cooler,0.8712599693865107
+CNN (sensor-failure training),20261128,0.5,valve,1.0
+CNN (sensor-failure training),20261128,0.5,pump,0.3250991711821205
+CNN (sensor-failure training),20261128,0.5,accumulator,0.5348363543764529
+CNN (sensor-failure training),20261128,0.5,stability,0.7260104976820811
+CNN (sensor-failure training),20261129,0.1,cooler,1.0
+CNN (sensor-failure training),20261129,0.1,valve,1.0
+CNN (sensor-failure training),20261129,0.1,pump,0.8204827072132902
+CNN (sensor-failure training),20261129,0.1,accumulator,0.5805458062611402
+CNN (sensor-failure training),20261129,0.1,stability,0.7213323162979914
+CNN (sensor-failure training),20261129,0.25,cooler,1.0
+CNN (sensor-failure training),20261129,0.25,valve,1.0
+CNN (sensor-failure training),20261129,0.25,pump,0.6608328633895333
+CNN (sensor-failure training),20261129,0.25,accumulator,0.575481167233287
+CNN (sensor-failure training),20261129,0.25,stability,0.7547355047355047
+CNN (sensor-failure training),20261129,0.5,cooler,0.8834544936826928
+CNN (sensor-failure training),20261129,0.5,valve,1.0
+CNN (sensor-failure training),20261129,0.5,pump,0.33416503813551096
+CNN (sensor-failure training),20261129,0.5,accumulator,0.44057210166784044
+CNN (sensor-failure training),20261129,0.5,stability,0.7154438860971524
